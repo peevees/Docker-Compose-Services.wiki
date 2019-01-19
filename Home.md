@@ -2,4 +2,4 @@
 
 ### Docker services info and configuration:
 
-*[Plex Media Server](Plex)
+* [Plex Media Server](Plex)
